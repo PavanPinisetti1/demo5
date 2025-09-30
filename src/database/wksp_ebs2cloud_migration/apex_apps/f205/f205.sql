@@ -36,10 +36,10 @@ prompt APPLICATION 205 - CICD_APP
 --   Exported By:     WKSP_EBS2CLOUD_MIGRATION
 --   Flashback:       0
 --   Export Type:     Application Export
---     Pages:                      4
---       Items:                    6
+--     Pages:                      3
+--       Items:                    5
 --       Processes:                4
---       Regions:                  4
+--       Regions:                  3
 --       Buttons:                  2
 --     Shared Components:
 --       Logic:
@@ -47,7 +47,7 @@ prompt APPLICATION 205 - CICD_APP
 --       Navigation:
 --         Lists:                  2
 --         Breadcrumbs:            1
---           Entries:              2
+--           Entries:              1
 --       Security:
 --         Authentication:         1
 --         Authorization:          1
@@ -105,7 +105,7 @@ wwv_imp_workspace.create_flow(
 ,p_substitution_value_01=>'CICD_APP'
 ,p_file_prefix => nvl(wwv_flow_application_install.get_static_app_file_prefix,'')
 ,p_files_version=>6
-,p_version_scn=>12213705862670
+,p_version_scn=>12213705975945
 ,p_print_server_type=>'INSTANCE'
 ,p_file_storage=>'DB'
 ,p_is_pwa=>'Y'
@@ -141,7 +141,7 @@ wwv_flow_imp_shared.create_list(
  p_id=>wwv_flow_imp.id(27650162128640402)
 ,p_name=>'Navigation Menu'
 ,p_list_status=>'PUBLIC'
-,p_version_scn=>12213705862447
+,p_version_scn=>12213705975945
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(27661851822640499)
@@ -150,15 +150,6 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_link_target=>'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
 ,p_list_item_icon=>'fa-home'
 ,p_list_item_current_type=>'TARGET_PAGE'
-);
-wwv_flow_imp_shared.create_list_item(
- p_id=>wwv_flow_imp.id(37330482519020066)
-,p_list_item_display_sequence=>20
-,p_list_item_link_text=>'DEMO_PAGE'
-,p_list_item_link_target=>'f?p=&APP_ID.:2:&APP_SESSION.::&DEBUG.:::'
-,p_list_item_icon=>'fa-file-o'
-,p_list_item_current_type=>'COLON_DELIMITED_PAGE_LIST'
-,p_list_item_current_for_pages=>'2'
 );
 end;
 /
@@ -882,12 +873,6 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_link=>'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
 ,p_page_id=>1
 );
-wwv_flow_imp_shared.create_menu_option(
- p_id=>wwv_flow_imp.id(37331237959020222)
-,p_short_name=>'DEMO_PAGE'
-,p_link=>'f?p=&APP_ID.:2:&APP_SESSION.::&DEBUG.:::'
-,p_page_id=>2
-);
 end;
 /
 prompt --application/shared_components/navigation/breadcrumbentry
@@ -1098,47 +1083,6 @@ wwv_flow_imp_page.create_page_item(
 ,p_name=>'P1_SMAPLE'
 ,p_item_sequence=>20
 ,p_prompt=>'Smaple'
-,p_display_as=>'NATIVE_TEXT_FIELD'
-,p_cSize=>30
-,p_field_template=>1609121967514267634
-,p_item_template_options=>'#DEFAULT#'
-,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
-  'disabled', 'N',
-  'submit_when_enter_pressed', 'N',
-  'subtype', 'TEXT',
-  'trim_spaces', 'BOTH')).to_clob
-);
-end;
-/
-prompt --application/pages/page_00002
-begin
-wwv_flow_imp_page.create_page(
- p_id=>2
-,p_name=>'DEMO_PAGE'
-,p_alias=>'DEMO-PAGE'
-,p_step_title=>'DEMO_PAGE'
-,p_autocomplete_on_off=>'OFF'
-,p_page_template_options=>'#DEFAULT#'
-,p_protection_level=>'C'
-,p_page_component_map=>'17'
-);
-wwv_flow_imp_page.create_page_plug(
- p_id=>wwv_flow_imp.id(37330768030020202)
-,p_plug_name=>'Breadcrumb'
-,p_region_template_options=>'#DEFAULT#:t-BreadcrumbRegion--useBreadcrumbTitle'
-,p_component_template_options=>'#DEFAULT#'
-,p_plug_template=>2531463326621247859
-,p_plug_display_sequence=>10
-,p_plug_display_point=>'REGION_POSITION_01'
-,p_menu_id=>wwv_flow_imp.id(27649671033640399)
-,p_plug_source_type=>'NATIVE_BREADCRUMB'
-,p_menu_template_id=>4072363345357175094
-);
-wwv_flow_imp_page.create_page_item(
- p_id=>wwv_flow_imp.id(26582542827181411)
-,p_name=>'P2_SAMPLE'
-,p_item_sequence=>10
-,p_prompt=>'Sample'
 ,p_display_as=>'NATIVE_TEXT_FIELD'
 ,p_cSize=>30
 ,p_field_template=>1609121967514267634
@@ -1374,4 +1318,4 @@ prompt  ...done
 
 
 
--- sqlcl_snapshot {"hash":"650f0b1af4e19d9c69849cd849c21cc6159c4eb2","type":"APEX_APPLICATIONS","name":"f205","schemaName":"WKSP_EBS2CLOUD_MIGRATION","sxml":""}
+-- sqlcl_snapshot {"hash":"701cf2fb8b82e16df2333c063c4f4be75d64a35a","type":"APEX_APPLICATIONS","name":"f205","schemaName":"WKSP_EBS2CLOUD_MIGRATION","sxml":""}

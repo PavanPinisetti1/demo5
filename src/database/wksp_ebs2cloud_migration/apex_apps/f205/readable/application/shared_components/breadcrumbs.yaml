@@ -19,17 +19,3 @@
         url: 'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
         page: 1 # Home
 
-  - # ====== Entry: DEMO_PAGE ====================================
-    id: 37331237959020222
-    identification: 
-      name: DEMO_PAGE
-      page-number: 2
-
-    execution: 
-      sequence: 10
-
-    link: 
-      target: 
-        url: 'f?p=&APP_ID.:2:&APP_SESSION.::&DEBUG.:::'
-        page: 2 # DEMO_PAGE
-

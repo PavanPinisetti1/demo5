@@ -5,7 +5,7 @@
     name: Navigation Menu
 
   subscription: 
-    version-number: 12213705862447
+    version-number: 12213705975945
 
   source: 
     type: Static Values
@@ -29,33 +29,6 @@
       target: 
         url: 'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
         page: 1 # Home
-
-    click-counting: 
-      count-clicks: false
-
-    user-defined-attributes: 
-      translatable: false
-
-  - # ====== Entry: DEMO_PAGE ====================================
-    id: 37330482519020066
-    label: 
-      label: DEMO_PAGE
-
-    icon: 
-      image/icon-css-classes: fa-file-o
-
-    layout: 
-      sequence: 20
-
-    is-current: 
-      type: Pages
-      pages: 
-      - 2
-
-    link: 
-      target: 
-        url: 'f?p=&APP_ID.:2:&APP_SESSION.::&DEBUG.:::'
-        page: 2 # DEMO_PAGE
 
     click-counting: 
       count-clicks: false
