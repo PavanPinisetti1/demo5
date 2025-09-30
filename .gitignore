@@ -3,6 +3,10 @@
 
 # Ignore all PowerShell scripts
 *.ps1
+
+reports
+
+
 # Oracle SQLcl Projects
 artifact/*
 var/*
